@@ -1,0 +1,9 @@
+# Build output
+build/
+.build/
+*.app
+*.dSYM/
+.swiftpm/
+
+# macOS
+.DS_Store
